@@ -78,3 +78,13 @@ button {
   padding: 10px;
   border: none;
 }
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+a:focus, button:focus {
+  outline: 2px solid #333333;
+  outline-offset: 3px;
+}
