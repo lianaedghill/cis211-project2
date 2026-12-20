@@ -29,6 +29,8 @@
       <h2>Our Sweet Treats</h2>
       <p>Our bakery offers a variety of freshly baked treats for everyone to enjoy.</p>
       <p>All prices listed are fictional.</p>
+      <label for="search">Search our baked goods:</label>
+      <input type="text" id="search" oninput="searchProducts()">
       <ul class="cards">
         <li>Chocolate Chip Cookies - Soft and chewy cookies. $2.50</li>
         <li>Blueberry Muffins - Fluffy muffins with fresh blueberries. $3.50</li>
@@ -38,7 +40,17 @@
     </section>
     <!-- Later: add space for two useful student-written JavaScript features
          after the JavaScript lessons. Do not count the supplied form helper. -->
+  <section>
+    <h2>Price Calculator</h2>
+    <label for="price">Price:</label>
+    <input type="number" id="price" min="0" step="0.01">
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" min="1">
+    <button onclick="calculateTotal()">Calculate</button>
+    <p>Total: <span id="total">$0.00</span></p>
+</section>
   </main>
   <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+<script src="script.js"></script>
 </body>
 </html>
