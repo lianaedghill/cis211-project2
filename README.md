@@ -12,7 +12,7 @@ Liana's Sweet and Warm Bakery offers a variety of freshly baked goods, including
 - contact.html: Allows visitors to test a contact form.
 
 ## Live site
-TODO: Add your GitHub Pages site address after publishing.
+https://lianaedghill.github.io/cis211-project2/
 
 ## Assets and credits
 The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
